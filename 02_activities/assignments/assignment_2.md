@@ -8,28 +8,41 @@
 - To test your evaluation skills, locate two public data visualizations online, one good and one bad  
     - You can find data visualizations at https://public.tableau.com/app/discover or https://datavizproject.com/, or anywhere else you like! 
 - For each visualization (good and bad):  
-    - Explain (with reference to material covered up to date, along with readings and other scholarly sources, as needed) why you classified that visualization the way you did.
-      ```
-      Your answer...
+    - Good example: http://peltiertech.com/replacement-for-oil-price-radial-chart/ 
+        - Explain (with reference to material covered up to date, along with readings and other scholarly sources, as needed) why you classified that visualization the way you did.
+        I classify the oil prices radial chart as a good data visualization because its design effectively supports both interpretation and persuasion. The chart shows oil prices over time using radial bars. It makes us to quickly identify periods of increase, decline and volatility in the oil prices. The circular layout supports the time-dependent structure of the data. I can also recognize long-term patterns rather than point-in-time values.
+        
+        A strength of this visualization is its use of contextual annotation. Important economic and geopolitical events are integrated directly into the chart. This helps viewers understand the causes behind price fluctuations. This aligns with data visualization principles that emphasize narrative context as essential for meaningful communication. The annotations guide the interpretation without overwhelming the data.
+        
+        Also, a limited color palette and proportional bar lengths reduce unnecessary decoration. While radial charts can reduce precision, the inclusion of reference rings and 0-100 scaling allows for reasonable comparison of values.
+
+        - How could this data visualization have been improved?  
+        The oil prices radial chart is  effective, but some improvements could strengthen its clarity. One limitation of radial charts is that bar lengths positioned at different angles can be harder to compare precisely. To address this, the visualization could include clearer numeric labels at key intervals. 
+        
+        Accessibility could also be improved. The use of red may create difficulties for viewers with color blindness. Also, increasing the font size or contrast of annotations would improve readability, especially for dense sections of the chart.
+        
+        In addition, a brief explanatory caption describing how to read the radial format. While visually engaging, radial charts are less familiar to many viewers and a short guide would reduce cognitive effort. 
 
 
-
-
-
-
-
-      ```
-    - How could this data visualization have been improved?  
-      ```
-      Your answer...
-
-
-
-
-
-
-      
-      ```
+    - Bad example: https://public.tableau.com/app/profile/lani.he/viz/WomeninNobelPrice/Dashboard 
+        - Explain (with reference to material covered up to date, along with readings and other scholarly sources, as needed) why you classified that visualization the way you did.
+        
+        I think the visualization of women’s representation among Nobel Prize winners as a poor data visualization because its design limits the data’s message and complicates interpretation. The radial format makes it difficult to compare percentages across time and Nobel categories.
+        
+        The main issue is the use of radial encodings for comparative data. Viewers must interpret angles, arcs and distances without a clear shared baseline. As a result, trends over time and differences between disciplines are not immediately understandable.
+        
+        The visualization also has visual clutter. Multiple concentric rings, dots and tick marks compete for attention. I don’t understand which elements convey the most important information. Color distinctions between categories are subtle and this reduces accessibility for color-blind viewers. Additionally, exact percentages are not clearly labeled and forces viewers to estimate values.
+       
+        - How could this data visualization have been improved?  
+        
+        This visualization could be improved by using a linear chart, such as a line or grouped bar chart, with clear axes and labeled values. Simplifying the design would significantly improve clarity.
+        
+        The Nobel Prize women visualization could be improved by prioritizing clarity and readability. Now, the graph looks visually nice but not clear. The most important improvement would be replacing the radial layout with a linear chart type, such as a line chart or grouped bar chart. Linear axes with a shared baseline would make it much easier to compare percentages across time and between Nobel categories.
+        
+        Removing unnecessary dotted arcs, excess tick marks and decorative lines would allow the data itself to stand out more clearly. Separating each Nobel category into small multiples would further reduce overlap.
+        
+        Clear labeling should be added to display exact percentages at key points, eliminating the need for estimation. The color scheme should be simplified and paired with direct labels rather than relying solely on a legend. Improving contrast and accessibility would ensure the visualization is interpretable by everyone.
+        
 - Word count should not exceed (as a maximum) 500 words for each visualization (i.e. 
 300 words for your good example and 500 for your bad example)
 
